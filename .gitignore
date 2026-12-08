@@ -1,0 +1,4 @@
+node_modules
+.env
+apps/web/.next
+.DS_Store
