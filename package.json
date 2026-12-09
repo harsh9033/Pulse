@@ -5,7 +5,8 @@
   "scripts": {
     "dev:api": "tsx watch apps/api/src/index.ts",
     "dev:worker": "tsx watch apps/worker/src/index.ts",
-    "simulate": "tsx packages/sdk/src/simulate.ts"
+    "simulate": "tsx packages/sdk/src/simulate.ts",
+    "start:all": "tsx apps/api/src/all.ts"
   },
   "dependencies": {
     "@clickhouse/client": "^1.8.0",
